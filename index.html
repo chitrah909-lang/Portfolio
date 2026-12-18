@@ -5,17 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Harichitra Thirumurugan - Web Developer</title>
   <meta name="description" content="Portfolio of Harichitra Thirumurugan, a fullstack web development intern.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <nav aria-label="Main navigation">
-      <a class="logo" href="#about">Harichitra T.</a>
+      <a class="logo" href="#home">Harichitra T.</a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Learning</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -23,50 +27,141 @@
 
   <main>
 
-    <section id="about">
-      <h1>Hi, I am Harichitra Thirumurugan</h1>
-      <p class="intro">
-        I am an aspiring fullstack web developer who enjoys turning ideas into clean, simple websites.
-        I am learning HTML, CSS and JavaScript, and I build pages that work well on every screen.
-      </p>
-      <a class="button" href="#contact">Get in touch</a>
-    </section>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <h1>Hi, I am Harichitra Thirumurugan</h1>
+          <p class="role">Aspiring fullstack web developer</p>
+          <p class="intro">
+            I turn ideas into clean, simple websites that work on every screen.
+            I am learning HTML, CSS and JavaScript, and building real projects as I go.
+          </p>
+          <div class="button-row">
+            <a class="button primary" href="#projects">View my projects</a>
+            <a class="button secondary" href="#contact">Contact me</a>
+          </div>
+        </div>
 
-    <section id="skills">
-      <h2>Skills</h2>
-      <ul class="cards">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Git and GitHub</li>
-        <li>Responsive design</li>
-      </ul>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Personal Portfolio Landing Page</h3>
-          <p>A responsive one-page website with my bio, skills and contact links, built with semantic HTML, Flexbox and Grid.</p>
-        </article>
-        <article class="card">
-          <h3>Interactive To-Do List</h3>
-          <p>A task manager where tasks can be added, completed and deleted, and are saved in the browser with LocalStorage.</p>
-        </article>
+        <!-- To use your own photo: delete the avatar div below, put your photo in the
+             images folder as profile.jpg, and use this line instead:
+             <img class="avatar-photo" src="images/profile.jpg" alt="Photo of Harichitra Thirumurugan"> -->
+        <div class="avatar" role="img" aria-label="Initials H T">HT</div>
       </div>
     </section>
 
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <div class="about-grid">
+          <p>
+            I am a beginner web developer who enjoys building things I can see and click.
+            I care about readable code, tidy layouts and pages that are easy to use on a phone.
+            Right now I am working through hands-on projects to build a strong foundation.
+          </p>
+          <dl class="facts">
+            <div><dt>Focus</dt><dd>Fullstack web development</dd></div>
+            <div><dt>Currently</dt><dd>Intern at InternCircle</dd></div>
+            <div><dt>Open to</dt><dd>Internships and learning projects</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="band">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <ul class="skills">
+          <li>
+            <div class="skill-head"><span>HTML5</span><span>Intermediate</span></div>
+            <div class="bar" style="--level: 75%" aria-hidden="true"></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>CSS3 (Flexbox and Grid)</span><span>Intermediate</span></div>
+            <div class="bar" style="--level: 70%" aria-hidden="true"></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Responsive design</span><span>Intermediate</span></div>
+            <div class="bar" style="--level: 70%" aria-hidden="true"></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>JavaScript</span><span>Beginner</span></div>
+            <div class="bar" style="--level: 40%" aria-hidden="true"></div>
+          </li>
+          <li>
+            <div class="skill-head"><span>Git and GitHub</span><span>Beginner</span></div>
+            <div class="bar" style="--level: 40%" aria-hidden="true"></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="cards">
+
+          <article class="card">
+            <h3>Personal Portfolio Landing Page</h3>
+            <p>A responsive one-page website with my bio, skills and contact links, built with semantic HTML, Flexbox and Grid.</p>
+            <ul class="tags">
+              <li>HTML5</li><li>CSS Grid</li><li>Flexbox</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://chitrah909-lang.github.io/portfolio/">Live site</a>
+              <a href="https://github.com/chitrah909/portfolio">Code on GitHub</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Interactive To-Do List</h3>
+            <p>A task manager where tasks can be added, completed and deleted, and are saved in the browser so they stay after a reload.</p>
+            <ul class="tags">
+              <li>JavaScript</li><li>LocalStorage</li><li>DOM</li>
+            </ul>
+            <p class="status">In progress</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- LEARNING -->
+    <section id="learning" class="band">
+      <div class="wrap">
+        <h2>My learning journey</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Now</h3>
+            <p>Completing the Fullstack Web Development internship at InternCircle, with HTML, CSS and JavaScript projects.</p>
+          </article>
+          <article class="card">
+            <h3>Next</h3>
+            <p>Building more JavaScript projects and getting comfortable with Git workflows.</p>
+          </article>
+          <article class="card">
+            <h3>Goal</h3>
+            <p>To grow into a confident fullstack developer who ships useful, accessible websites.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
     <section id="contact">
-      <h2>Contact</h2>
-      <p>Want to work together or just say hello? Reach me here:</p>
-      <ul class="contact-list">
-        <li><a href="mailto:chitrah909@gmail.com">chitrah909@gmail.com</a></li>
-        <li>
-          <a href="https://www.linkedin.com/in/harichitra-thirumurugan-021496387"
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p class="contact-text">Want to work together or just say hello? I would love to hear from you.</p>
+        <div class="button-row">
+          <a class="button solid" href="mailto:chitrah909@gmail.com">Email me</a>
+          <a class="button outline" href="https://www.linkedin.com/in/harichitra-thirumurugan-021496387"
              target="_blank" rel="noopener">LinkedIn profile</a>
-        </li>
-      </ul>
+        </div>
+        <p class="email-line">chitrah909@gmail.com</p>
+      </div>
     </section>
 
   </main>
